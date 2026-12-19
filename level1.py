@@ -13,7 +13,7 @@ else:
     
 #2. Check if a number is even or odd
 num = int(input("ENTER A NUMBER : "))
-if num % 2 == 0:
+if num % 2 == 0:  # %= modulus which checks remainder 
     print("even")
     
 else:
