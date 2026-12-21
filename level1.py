@@ -89,3 +89,129 @@ elif char.isdigit():
     print("digit")
 else:
     print("special character")
+
+#level 2  = Nested If & Multiple Conditions
+
+#1.Take three sides and check if they form a valid triangle.
+n1 = int(input("ENTER SIDE 1 : "))
+n2 = int(input("ENTER SIDE 2 : "))
+n3 = int(input("ENTER SIDE 3 : "))
+
+if n1 > 0 and n2 > 0 and n3 > 0 and n1+n2 > n3 and n2 + n3 > n1 and n1 + n3 > n2:
+    print("valid triangle")
+else:
+    print("invalid triangle")
+
+#2. If the sides form a valid triangle, determine whether it is equilateral, isosceles, orscalene
+n1 = int(input("ENTER SIDE 1 : "))
+n2 = int(input("ENTER SIDE 2 : "))
+n3 = int(input("ENTER SIDE 3 : "))
+
+if n1 == n2 and n2 == n3 and n1 == n3:
+    print("equilateral triangle") #all sides are equal 
+    
+elif n1 == n2 or n2 == n3 or n1 == n3:
+    print("isosceles triangle") #any two sides are equal 
+    
+else:
+    print("scalene triangle")  # no sides are equal
+
+#3. Take marks (0–100) and print the corresponding grade (A/B/C/D/F).
+marks = int(input("ENTER MARKS : "))
+if marks >= 90:
+    print("A")
+elif marks >= 80:
+    print("B")
+elif marks >= 60:
+    print("C")
+elif marks >= 40:
+    print("D")
+else:
+    print("F")
+
+#4.Check if one of two given numbers is a multiple of the other
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+if num1 == 0 and num2 == 0:
+    print("0 and 0 (division by zero is undefined)")
+elif num1 == 0 or num2 == 0:
+    print("0 is a multiple of any non-zero number")
+elif num1 % num2 == 0:
+    print(f"{num1} is a multiple of {num2}")
+elif num2 % num1 == 0:
+    print(f"{num2} is a multiple of {num1}")
+else:
+    print("Neither is a multiple of the other")
+
+#5. Take the hour of the day (0–23) and print “Good Morning”, “Good Afternoon”, “GoodEvening”, or “Good Night".
+hour = int(input("Enter hour (0-23): "))
+
+if hour < 0 or hour > 23:
+    print("Invalid hour")
+elif 5 <= hour <= 11:
+    print("Good Morning")
+elif 12 <= hour <= 16:
+    print("Good Afternoon")
+elif 17 <= hour <= 20:
+    print("Good Evening")
+else:
+    print("Good Night")
+
+#6. Check voting eligibility for a given age (18+).
+age = int(input("Enter age: "))
+
+if age < 0:
+    print("Invalid age")
+elif age >= 18:
+    print("Eligible to vote")
+else:
+    print("Not eligible to vote")
+
+#7. Take two numbers and determine whether both are even, both are odd, or one is even and one is odd
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+if num1 % 2 == 0 and num2 % 2 == 0:
+    print("Both are even")
+elif num1 % 2 != 0 and num2 % 2 != 0:
+    print("Both are odd")
+else:
+    print("One is even and one is odd")
+
+#8. Take an alphabet character and check if it lies between ‘a’ and ‘m’ or ‘n’ and ‘z’.
+ch = input("Enter an alphabet character: ").lower()
+
+if len(ch) != 1 or not ch.isalpha():
+    print("Not a valid alphabet character")
+elif "a" <= ch <= "m":
+    print("Between 'a' and 'm'")
+else:
+    print("Between 'n' and 'z'")
+
+#9. Take a day number (1–7) and print the corresponding day name.
+day = int(input("Enter day number (1-7): "))
+
+days = {
+    1: "Monday",
+    2: "Tuesday",
+    3: "Wednesday",
+    4: "Thursday",
+    5: "Friday",
+    6: "Saturday",
+    7: "Sunday",
+}
+
+print(days.get(day, "Invalid day number"))
+
+#10.Take a month number (1–12) and print the number of days in that month (ignore leap years).
+month = int(input("Enter month number (1-12): "))
+
+if month == 2:
+    print("28 days")
+elif month in (4, 6, 9, 11):
+    print("30 days")
+elif month in (1, 3, 5, 7, 8, 10, 12):
+    print("31 days")
+else:
+    print("Invalid month number")
