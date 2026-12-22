@@ -215,3 +215,16 @@ elif month in (1, 3, 5, 7, 8, 10, 12):
     print("31 days")
 else:
     print("Invalid month number")
+
+#level 3 = number logic 
+#1. Take a 3-digit number and check if all digits are distinct
+digit = int(input("ENTER THREE DIGIT NUMBER : "))
+first = digit // 100  # // = finds quotient 
+second = (digit//10) % 10  # % = finds remainder
+third = digit % 10
+if first!= second and second != third and third != first:
+    print("ALL DIGITS ARE DISTINCT")
+else:
+    print("NOT DISTINCT")
+
+#2. 
