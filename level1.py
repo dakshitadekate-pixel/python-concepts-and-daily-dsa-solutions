@@ -227,4 +227,102 @@ if first!= second and second != third and third != first:
 else:
     print("NOT DISTINCT")
 
-#2. 
+#2. Take a 3-digit number and determine if the middle digit is the largest, smallest, orneither
+num = abs(int(input("ENTER THREE DIGIT NUMBER : "))
+if 100<= num <= 999:
+          a,b,c = num\\100,(num\\100)%10,num%10
+    if b =max(a,b,c) and a != b and c != b:
+        print("middle digit is the largest one")
+    elif b == min(a,b,c) and a != b and c != b:
+        print("middle digit is not largest one")
+    else:
+        print("middle digit is neither")
+
+    else:
+        print("enter three digit number")
+
+#3. Take a 4-digit number and check if the first and last digits are equal
+n = abs(int(input("Enter a 4-digit number: ")))
+
+if 1000 <= n <= 9999:
+    first = n // 1000
+    last = n % 10
+
+    if first == last:
+        print("First and last digits are equal")
+    else:
+        print("First and last digits are not equal")
+else:
+    print("Please enter a valid 4-digit number")
+
+#4. Check whether a given integer is single-digit, double-digit, or multi-digit.
+num = abs(int(input("ENTER A NUMBER : ")))
+
+if num < 10:
+    print("single digit")
+elif num < 100:
+    print("double digit")
+else:
+    print("multi digit")
+
+#5. Check if a number is a multiple of 7 or ends with 7
+num = abs(int(input("Enter a number: ")))
+
+if num % 7 == 0 or num % 10 == 7:
+    print("The number is a multiple of 7 or ends with 7")
+else:
+    print("The number is neither a multiple of 7 nor ends with 7")
+
+#6. Take coordinates (x, y) and determine which quadrant the point lies in
+x = float(input("ENTER X COORDINATES: "))
+y = float(input("ENTER Y COORDINATES : "))
+if x >0 and y > 0 :
+    print("I qudrant")
+elif x < 0 and y > 0:
+    print("II quadrant")
+elif x < 0 and y < 0 :
+    print("III quadrant")
+elif x > 0 and y < 0 :
+    print("IV quadrant")
+elif x == 0 and y == 0:
+    print("origin")
+elif x == 0:
+    print("on y axis")
+else:
+    print("on x axis")
+
+#7.Check if an amount can be evenly divided into 2000, 500, and 100 currency notes
+amount = int(input("Enter amount: "))
+
+if amount > 0 and amount % 100 == 0:
+    n2000 = amount // 2000
+    amount %= 2000
+
+    n500 = amount // 500
+    amount %= 500
+
+    n100 = amount // 100
+
+    print(f"2000s: {n2000}, 500s: {n500}, 100s: {n100}")
+else:
+    print("Cannot be evenly divided")
+
+#8. Check if a number lies within the range [100,999]
+num = float(input("Enter a number: "))
+
+if 100 <= num <= 999:
+    print("The number lies within the range [100, 999]")
+else:
+    print("The number does not lie within the range [100, 999]")
+
+#9. 9. Take two angles of a triangle and compute the third angle.
+a = float(input("Enter first angle: "))
+b = float(input("Enter second angle: "))
+
+if a > 0 and b > 0 and (a + b) < 180:
+    third = 180 - (a + b)
+    print(f"The third angle is {third}")
+else:
+    print("Invalid angles for a triangle")
+
+#10. Check whether a number is a perfect square (without using the square root function)
