@@ -326,3 +326,13 @@ else:
     print("Invalid angles for a triangle")
 
 #10. Check whether a number is a perfect square (without using the square root function)
+n = int(input("ENTER NUMBER : ))
+i = 0
+while i*i < n:
+    i += 1
+if i*i == n:
+    print(f"{n} is a perfect square ({i} * {i})")
+else:
+    print(f"{n} is not a perfect square")
+
+#level = 4 (Logical Operators & Compound Statements)
