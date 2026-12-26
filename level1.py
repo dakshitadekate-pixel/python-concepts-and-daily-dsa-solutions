@@ -315,7 +315,7 @@ if 100 <= num <= 999:
 else:
     print("The number does not lie within the range [100, 999]")
 
-#9. 9. Take two angles of a triangle and compute the third angle.
+#9.Take two angles of a triangle and compute the third angle.
 a = float(input("Enter first angle: "))
 b = float(input("Enter second angle: "))
 
@@ -326,13 +326,119 @@ else:
     print("Invalid angles for a triangle")
 
 #10. Check whether a number is a perfect square (without using the square root function)
-n = int(input("ENTER NUMBER : ))
+n = int(input("Enter a number: "))
+
 i = 0
-while i*i < n:
+while i * i < n:
     i += 1
-if i*i == n:
+
+if i * i == n:
     print(f"{n} is a perfect square ({i} * {i})")
 else:
     print(f"{n} is not a perfect square")
 
-#level = 4 (Logical Operators & Compound Statements)
+# level = 4 (Logical Operators & Compound Statements)
+#1. Take a character and check if it is a letter, a digit, or neither.
+n = input("ENTER CHARACTER: ")
+if ch.isalpha():
+    print("alphabets")
+elif ch.isdigit():
+    print("digit")
+else:
+    print("neither")
+
+#2. Take a number and print “Fizz” if divisible by 3, “Buzz” if divisible by 5, and “FizzBuzz” if divisible by both.
+n = int(input("ENTER A NUMBER : "))
+
+if n % 3 == 0 and n % 5 == 0:
+    print("FIZZBUZZ")
+elif n % 3 == 0:
+    print("FIZZ")
+elif n % 5 == 0:
+    print("BUZZ")
+else:
+    print("take another number")
+
+#3. Take three numbers and print the median value (neither maximum nor minimum)
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+nums = sorted([a, b, c])
+print("Median:", nums[1])
+
+#4.Take 24-hour time (hours and minutes) and print whether it is AM or PM
+hours = int(input("Enter hours (0-23): "))
+minutes = int(input("Enter minutes (0-59): "))
+
+if hours < 0 or hours > 23 or minutes < 0 or minutes > 59:
+    print("Invalid time")
+elif hours < 12:
+    print("AM")
+else:
+    print("PM")
+
+#5. Take income and age, and check if eligible for tax (age > 18 and income > 5 L)
+income = float(input("ENTER INCOME :"))
+age = int(input("ENTER AGE: "))
+if income > 500000 and age > 18:
+    print("eligible")
+else:
+    print("NOT eligible")
+
+#6. Take two numbers and check if both are positive and their sum is less than 100.
+n1 = int(input("ENTER FIRST NUMBER : "))
+n2 = int(input("ENTER SECOND NUMBER : "))
+
+if n1 > 0 and n2 > 0 and (n1 + n2) < 100:
+    print("Both are positive and their sum is less than 100")
+else:
+    print("Condition not satisfied")
+
+#7. Take a single digit (0–9) and print its word form (“Zero” to “Nine”).
+words = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"]
+n = int(input("Enter a single digit (0-9): "))
+
+if 0 <= n <= 9:
+    print(words[n])
+else:
+    print("Invalid input! Please enter a digit between 0 and 9.")
+
+# 8. Take a weekday number (1–7) and determine if it is a weekday or weekend.
+day = int(input("Enter weekday number (1-7): "))
+
+if day < 1 or day > 7:
+    print("Invalid input! Please enter a number between 1 and 7.")
+elif day <= 5:
+    print("Weekday")
+else:
+    print("Weekend")
+
+#9.Take electricity units consumed and calculate the bill as per slabs (using if-else)
+units = float(input("Enter electricity units consumed: "))
+
+if units < 0:
+    print("Invalid input! Units cannot be negative.")
+elif units <= 100:
+    bill = units * 5
+    print("Total bill: ₹", bill)
+elif units <= 200:
+    bill = (100 * 5) + ((units - 100) * 7)
+    print("Total bill: ₹", bill)
+else:
+    bill = (100 * 5) + (100 * 7) + ((units - 200) * 10)
+    print("Total bill: ₹", bill)
+
+#10. take a password string and check basic rules (length ≥ 8 and contains at least one dgit
+password = input("Enter your password: ")
+
+has_digit = False
+for ch in password:
+    if ch.isdigit():
+        has_digit = True
+        break
+
+if len(password) >= 8 and has_digit:
+    print("Valid password")
+else:
+    print("Invalid password (must be at least 8 characters and contain a digit)")
