@@ -442,3 +442,131 @@ if len(password) >= 8 and has_digit:
     print("Valid password")
 else:
     print("Invalid password (must be at least 8 characters and contain a digit)")
+
+#level 5 = Creative / Tricky Logical Scenarios.
+#1. Take coordinates (x, y) and check if the point lies on the X-axis, Y-axis, or at the origin.
+x = float(input("Enter x coordinates : "))
+y = float(input("Enter y coordinates : "))
+if x == 0 and y == 0:
+    print("x and y coordinates are on origin ")
+elif x == 0:
+    print("coordinate on y axis")
+elif y == 0:
+    print("coordinate on x axis")
+else:
+    print("take other coordinates")
+
+#2. Take three numbers and check if they can form a Pythagorean triplet.
+a = int(input("ENTER FIRST NUMBER : "))
+b = int(input("ENTER SECOND NUMBER : "))
+c = int(input("ENTER THIRD NUMBER : "))
+
+py_tr = sorted([a, b, c])  # fixed bracket order
+x, y, z = py_tr              # unpack smallest, middle, largest
+
+if x <= 0:                   # rejects 0 and negative numbers
+    print("not a pythagorean triplet")
+elif x * x + y * y == z * z:
+    print("pythagorean triplet")
+else:
+    print("not a pythagorean triplet")
+
+#3.Take day and month and check if it forms a valid calendar date (ignoring leap years).
+day = int(input("Enter day: "))
+month = int(input("Enter month: "))
+
+if month < 1 or month > 12:
+    print("Invalid date")
+else:
+    if month == 2:
+        max_days = 28
+    elif month in (4, 6, 9, 11):
+        max_days = 30
+    else:
+        max_days = 31
+
+    if 1 <= day <= max_days:
+        print("Valid date")
+    else:
+        print("Invalid date")
+
+#4. Take time (hours and minutes) and print the smaller angle between the hour and minute hands
+
+#5.Take three numbers and check if they are in arithmetic progression
+a = int(input("ENTER FIRST DIGIT : "))
+b = int(input("ENTER SECOND DIGIT : "))
+c = int(input("ENTER THIRD DIGIT : "))
+arithmetic = sorted([a,b,c])
+a,b,c = arithmetic 
+if b - a == c -b:
+    print("arithmetic progression ")
+else:
+    print("not an arithmetic progression ")
+
+#6.Take three numbers and check if they are in geometric progression.
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+# Sort so input order doesn't matter (e.g., 18, 2, 6 -> 2, 6, 18)
+nums = sorted([a, b, c])
+a, b, c = nums
+
+if a != 0 and b * b == a * c:
+    print("Geometric Progression")
+else:
+    print("Not in Geometric Progression")
+
+#7. Take a 3-digit number and check if the sum of the first and last digit equals the middle digit.
+num = int(input("Enter a 3-digit number: "))
+
+# Make sure it's actually a 3-digit number (100 to 999)
+if 100 <= num <= 999:
+    first = num // 100
+    middle = (num // 10) % 10
+    last = num % 10
+
+    if first + last == middle:
+        print("Yes, sum of first and last digit equals the middle digit")
+    else:
+        print("No, sum of first and last digit does not equal the middle digit")
+else:
+    print("Please enter a valid 3-digit number")
+
+#8.Take an integer (1–9999) and check if the sum of its digits is greater than the product of its digits.
+
+#9.Take two dates (day and month) and determine which one comes first in the calendar.
+d1 = int(input("Enter first date's day: "))
+m1 = int(input("Enter first date's month: "))
+
+d2 = int(input("Enter second date's day: "))
+m2 = int(input("Enter second date's month: "))
+
+if (m1, d1) < (m2, d2):
+    print("First date comes first")
+elif (m2, d2) < (m1, d1):
+    print("Second date comes first")
+else:
+    print("Both dates are the same")
+
+#10. Take a year and print the corresponding century (e.g., “19th century”, “20th century”)
+year = int(input("Enter a year: "))
+
+if year <= 0:
+    print("Please enter a valid positive year")
+else:
+    century = (year + 99) // 100
+
+    # Determine the correct suffix (st, nd, rd, th)
+    if 11 <= (century % 100) <= 13:
+        suffix = "th"
+    elif century % 10 == 1:
+        suffix = "st"
+    elif century % 10 == 2:
+        suffix = "nd"
+    elif century % 10 == 3:
+        suffix = "rd"
+    else:
+        suffix = "th"
+
+    print(f"{century}{suffix} century")
