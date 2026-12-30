@@ -56,4 +56,81 @@ for i in range(1,n+1):
     product *= n
 print(product)
 
-    
+#Level 2: Number-based Looping Logic
+#1. Count the number of digits in a given number
+n = abs(int(input("ENTER NUMBER : ))
+if n == 0:
+    digit = 1
+else:
+    digit = 0
+    while n > 0:
+        digit += 1
+        n // 10
+print(digit)
+
+#2. Print the reverse of a given number
+n = abs(int(input("ENTER NUMBER : ")))
+rev = 0
+while n > 0:
+    digit = n % 10
+    rev = rev * 10 + digit
+    n //= 10
+print(rev)
+
+#3.Check if a number is a palindrome
+n = abs(int(input("ENTER NUMBER : ")))
+original = n
+rev = 0
+
+while n > 0:
+    digit = n % 10
+    rev = rev * 10 + digit
+    n //= 10
+
+if original == rev:
+    print("Palindrome")
+else:
+    print("Not Palindrome")
+
+#4.Find the sum of digits of a number.
+n = int(input("ENTER NUMBER : "))
+total = 0
+while n > 0:
+    digit = n % 10:
+    total += digit 
+    n //= 10
+print(total)
+
+#5. Check if a number is an Armstrong number.
+n = abs(int(input("ENTER NUMBER : ")))
+original = n
+power = len(str(n))
+total = 0
+
+while n > 0:
+    digit = n % 10
+    total += digit ** power
+    n //= 10
+
+if original == total:
+    print("Armstrong Number")
+else:
+    print("Not an Armstrong Number")
+
+##6. Check if a number is a perfect number.
+n = int(input("ENTER NUMBER : "))
+total = 0
+
+if n <= 0:
+    print("Not a Perfect Number")
+else:
+    for i in range(1, n):
+        if n % i == 0:
+            total += i
+
+    if total == n:
+        print("Perfect Number")
+    else:
+        print("Not a Perfect Number")
+
+#7. Print all prime numbers between 1 and 100.
