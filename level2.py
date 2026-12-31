@@ -117,7 +117,7 @@ if original == total:
 else:
     print("Not an Armstrong Number")
 
-##6. Check if a number is a perfect number.
+#6. Check if a number is a perfect number.
 n = int(input("ENTER NUMBER : "))
 total = 0
 
@@ -134,3 +134,52 @@ else:
         print("Not a Perfect Number")
 
 #7. Print all prime numbers between 1 and 100.
+for num in range(2,101):
+    is_prime = True 
+    for i in range(2,int(num**0.5)+1):
+        if num % i == 0:
+            is_prime = False 
+            break 
+        if is_prime :
+            print(num, end = " ")
+
+#8.check if number is prime or not 
+num = int(input("ENTER NUMBER : "))
+
+if num <= 1:
+    print("not a prime number")
+else:
+    is_prime = True
+    for i in range(2, int(num ** 0.5) + 1):
+        if num % i == 0:
+            is_prime = False
+            break
+
+    if is_prime:
+        print("prime number")
+    else:
+        print("not a prime number")
+
+#9. Print Fibonacci series up to n terms.
+n = int(input("ENTER NUMBER : "))
+a,b = 0,1
+if n < 0:
+    print("TAKE A POSITIVE NUMBER ")
+else:
+    for_in range(n):
+        print(a,end=" ")
+        a,b = b,a+b
+
+#10.print sum of first n terms of Fibonacci series.
+n = int(input("Enter number of terms: "))
+a, b = 0, 1
+total = 0
+if n <= 0:
+    print("Please enter a positive integer.")
+else:
+    for _ in range(n):
+        print(a, end=" ")
+        total += a
+        a, b = b, a + b
+    print()
+    print("Sum:", total)
