@@ -272,6 +272,78 @@ for i in range(n):
     print(term, end=" ")
     term *= r
 
+#Level 5: Logical Loop Combinations
+#1. Print all numbers whose sum of digits is even (1–100).
+for num in range(1,101):
+    digit_sum = sum(int(digit) for digit in str (num))
+    if digit_sum % 2 == 0:
+        print(num,end = " ")
+
+#2. Count how many numbers between 1–500 are divisible by 7 but not by 5
+count = 0
+for num in range(1, 501):
+    if num % 7 == 0 and num % 5 != 0:
+        count += 1
+print("Count:", count)
+
+#3. Print all numbers that are palindromes between 1–500.
+for num in range(1,501):
+    s = str(num)
+    if s == "".join(reversed(s)):
+        print(num, end = "")
+
+#4. Print numbers between 1–100 whose digits add up to a multiple of 3
+for num in range(1, 101):
+  # Calculate the sum of digits
+  digit_sum = sum(int(digit) for digit in str(num))
+  if digit_sum % 3 == 0:
+    print(num, end=" ")
+
+#5. Find the smallest and largest digit in a given number
+num = int(input("Enter a number: "))
+digits = [int(d) for d in str(abs(num))]
+smallest = min(digits)
+largest = max(digits)
+print("Smallest digit:", smallest)
+print("Largest digit:", largest)
+
+#6. Print all numbers from 1–n whose binary representation has an even number of 1s
+n = int(input("Enter n: "))
+for num in range(1, n + 1):
+    # bin(num) converts number to binary string (e.g., '0b101')
+    # .count('1') counts how many '1's are in it
+    if bin(num).count('1') % 2 == 0:
+        print(num, end=" ")
+
+#7.Print a pattern where each row i prints i*i.
+n = int(input("Enter number of rows: "))
+for i in range(1, n + 1):
+    print(i * i)
+
+#8. Print factorial of each number from 1 to n.
+n = int(input("Enter n: "))
+fact = 1
+for i in range(1, n + 1):
+    fact = fact * i
+    print(f"Factorial of {i} is {fact}")
+
+
+#9. Print the sum of all odd digits and even digits separately in a number
+n = int(input("ENTER NUMBER : "))
+digits = [int(d) for d in str(abs(n))]
+even_sum = sum(d for d in digits if d % 2 == 0)
+odd_sum = sum(d for d in digits if d % 2 != 0)
+print("Sum of even digits:", even_sum)
+print("Sum of odd digits:", odd_sum)
+
+#10. Take 5 numbers as input. If the user enters 0, skip it using continue. At the end, print the sum of all non-zero numbers entered
+total = 0
+for i in range(5):
+    n = int(input("ENTER NUMBER : "))
+    if n == 0:
+        continue 
+    total += n
+print("Sum:", total)
 
 
 
