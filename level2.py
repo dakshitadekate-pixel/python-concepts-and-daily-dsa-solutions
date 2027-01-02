@@ -239,9 +239,38 @@ for i in range(1, n + 1):
 print("Sum of factors:", total)
 
 #8. Check if a number is a strong number (sum of factorials of digits = number)
+n = int(input("ENTER DIGITS : "))
+original = n
+total = 0
+while n > 0 :
+    digit = n% 10:
+    fact = 1
+    for i in range(1,n+1):
+        fact *= i
+        total += fact 
+        n//10
+if total == original and original > 0:
+    print(original, "is a Strong Number")
+else:
+    print(original, "is NOT a Strong Number")
 
+#9.Print first n terms of an arithmetic progression (a, d)
+a = int(input("ENTER FIRST TERM (a) : "))
+d = int(input("ENTER COMMON DIFFERENCE (d) : "))
+n = int(input("ENTER NUMBER OF TERMS (n) : "))
+term = a 
+for i in range(an):
+    print(term, end = "")
+    term += d
 
-
+#10.Print first n terms of a geometric progression (a, r)
+a = int(input("ENTER FIRST TERM (a) : "))
+r = int(input("ENTER COMMON RATIO (r) : "))
+n = int(input("ENTER NUMBER OF TERMS (n) : "))
+term = a
+for i in range(n):
+    print(term, end=" ")
+    term *= r
 
 
 
