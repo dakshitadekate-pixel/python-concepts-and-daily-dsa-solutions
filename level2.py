@@ -183,3 +183,79 @@ else:
         a, b = b, a + b
     print()
     print("Sum:", total)
+
+# Level 3: Mathematical & Logical Patterns
+#1. Print the squares of numbers from 1 to n.
+n = abs(int(input("ENTER NUMBER : ")))
+for i in range(1,n+1):
+        square = i*i
+        print(square)
+
+#2.  Print cubes of numbers from 1 to n.
+n = abs(int(input("ENTER CUBE ")))
+for i in range(1,n+1):
+    cube = i*i*i
+    print(cube,end = " ")
+
+#3.Print all numbers between a and b divisible by 7
+a = int(input("ENTER FIRST NUMBER : "))
+b = int(input("ENTER SECOND NUMBER : "))
+for i in range(a, b + 1):
+    if i % 7 == 0:
+        print(i, end=" ")
+
+#4. Find HCF (GCD) of two numbers using loops.
+a = abs(int(input("ENTER 1ST NUMBER : ")))
+b = abs(int(input("ENTER 2ND NUMBER : ")))
+hcf = 1
+for i in range(1, min(a, b) + 1):
+    if a % i == 0 and b % i == 0:
+        hcf = i
+print("HCF:", hcf)
+
+#5. Find LCM of two numbers using loops
+a = abs(int(input("ENTER 1ST NUMBER : ")))
+b = abs(int(input("ENTER 2ND NUMBER : ")))
+lcm = max(a, b)
+while True:
+    if lcm % a == 0 and lcm % b == 0:
+        break
+    lcm += 1
+print("LCM is:", lcm)
+
+#6.Print all factors of a given number
+n = abs(int(input("ENTER NUMBER : ")))
+
+for i in range(1, n + 1):
+    if n % i == 0:
+        print(i, end=" ")
+
+#7. Find the sum of all factors of a number.
+n = abs(int(input("ENTER NUMBER : ")))
+total = 0
+for i in range(1, n + 1):
+    if n % i == 0:
+        total += i
+print("Sum of factors:", total)
+
+#8. Check if a number is a strong number (sum of factorials of digits = number)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
